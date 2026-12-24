@@ -6,11 +6,7 @@ Shell Count keeps the remaining **live** and **blank** shells in the top-right c
 
 ## In-game preview
 
-*English screenshot coming soon.* [See the Chinese HUD in a match](README.zh-CN.md#游戏截图)
-
-<!-- Replace the line above with the following after uploading shell-count-en.png
-![Live and blank counts in the top-right corner of Buckshot Roulette](shell-count-en.png)
--->
+![Buckshot Roulette with 3 live shells and 4 blanks shown in the top-right corner](shell-count-en.png)
 
 ## Reading the HUD
 
